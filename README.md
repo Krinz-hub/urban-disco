@@ -2,6 +2,10 @@
 
 An Obsidian-ready personal context vault compiled from information Dev has shared in ChatGPT conversations.
 
+## Graph View
+
+![Obsidian Vault Graph](assets/obsidian-graph.png)
+
 ## How to use
 1. Download and extract `Dev_Kansakar_Obsidian_Vault.zip`.
 2. Open Obsidian.
